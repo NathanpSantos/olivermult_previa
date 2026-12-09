@@ -1,8 +1,8 @@
-# Oliver Multi | Catálogo digital
+# Oliver Mult
 
-Vitrine de produtos de beleza e utilidades da Oliver Multi. O visitante pode buscar um item, ver suas fotos e abrir o anúncio correspondente na Shopee, onde a compra é concluída.
+Vitrine de produtos de beleza e utilidades da Oliver Mult. O visitante pode buscar um item, ver suas fotos e abrir o anúncio correspondente na Shopee, onde a compra é concluída.
 
-[Abrir a loja Oliver Multi na Shopee](https://shopee.com.br/olivermult)
+[Abrir a loja Oliver Mult na Shopee](https://shopee.com.br/olivermult)
 
 ## O que o catálogo oferece
 
